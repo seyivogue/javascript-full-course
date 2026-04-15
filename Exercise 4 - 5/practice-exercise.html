@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart Quantity</title>
+  <style>
+
+    a:hover {
+      color: red;
+    }
+    h3 {
+      
+    }
+
+    .amount {
+      color: green;
+    }
+
+    .cart-quantity {
+      background-color: goldenrod;
+      border: none;
+      padding: 10px 16px 10px 16px;
+      border-radius: 18px;
+    }
+
+    .cart-quantities {
+      background-color: orange;
+      border: none;
+      padding: 10px 14px;
+      border-radius: 18px;
+    }
+
+    .reset-cart {
+      background-color: green;
+      color: white;
+      border: none;
+      padding: 10px 16px 10px 16px;
+      border-radius: 18px;
+    }
+  </style>
+</head>
+<body>
+  <a href="https//:www.amazon.com">Back to Amazon</a>
+
+    <h3>Nike Black Running Shoes</h3>
+
+    <p class="amount"><b>$39 - in stock.</b></p>
+    <p>Free delivery tomorrow.</p>
+
+    <button class="cart-quantity" onclick="
+    cartQuantity++;
+    console.log(`Cart quantity: ${cartQuantity}`);
+    ">Add to Cart</button>
+
+    <button class="cart-quantities" onclick="
+    cartQuantity = cartQuantity + 2;
+    console.log(`Cart quantity: ${cartQuantity}`);">
+    +2</button>
+
+    <button class="cart-quantities" onclick="
+    cartQuantity = cartQuantity +  3;
+    console.log(`Cart quantity: ${cartQuantity}`);">+3</button>
+
+    <button class="reset-cart" onclick="
+    cartQuantity = 0;
+    console.log(`Cart was reset.`);
+    console.log(`Cart quantity: ${cartQuantity}`);">Reset Cart</button>
+
+    <script>
+      let cartQuantity = 0;
+    </script>
+</body>
+</html>

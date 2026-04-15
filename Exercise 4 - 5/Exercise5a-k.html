@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 5a - n</title>
+</head>
+<body>
+  <button onclick="
+  cartQuantity = cartQuantity + 4;
+  console.log(`Cart Quantity: ${cartQuantity}`);
+  ">+4</button>
+
+  <button onclick="
+    cartQuantity += 5;
+    console.log(`Cart quantity: ${cartQuantity}`);">+5</button>
+
+  <button onclick="
+  cartQuantity = cartQuantity - 1;
+  console.log(`One item was removed: ${cartQuantity}`);">Remove from Cart</button>
+
+  <button onclick="
+  cartQuantity -= 2;
+  console.log(`Two item was removed: ${cartQuantity}`);">-2</button>
+
+    <button onclick="
+  cartQuantity -= 3;
+  console.log(`Two item was removed: ${cartQuantity}`);">-3</button>
+
+  <script>
+    let name = 'Seyi';
+    console.log(name);
+    console.log(`my name is: ${name}`);
+
+    let cost = 5 + (3 * 2) + 9;
+    console.log(`Cost of food:$${cost}`);
+    
+    let tax = cost * 0.1;
+    console.log(`Tax(10%): $${tax}`);
+
+    let totalCost = cost + tax;
+    console.log(`Total cost: $${totalCost}`);
+
+    let cartQuantity = 0;
+  </script>
+
+  </body>
+</html>

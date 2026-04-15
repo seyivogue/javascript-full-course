@@ -1,0 +1,14 @@
+    .toggle-button {
+      background-color: rgb(230, 230, 230);
+      font-weight: bold;
+      border-radius: 5px;
+      padding: 10px 15px;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      margin-right: 10px;
+    }
+    .is-toggled {
+      background-color: black;
+      color: white;
+    }
